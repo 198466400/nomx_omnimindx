@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus OmniMind X</title>
+
+<style>
+:root{
+    --bg:#070b14;
+    --card:#101827;
+    --accent:#00d4ff;
+    --accent2:#7b61ff;
+    --text:#f5f7fa;
+    --muted:#a8b2c1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,Arial,sans-serif;
+    background:linear-gradient(135deg,#050913,#111827);
+    color:var(--text);
+    line-height:1.6;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    max-width:750px;
+    margin:20px auto;
+    color:var(--muted);
+    font-size:1.1rem;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 16px;
+    border:1px solid var(--accent);
+    border-radius:30px;
+    color:var(--accent);
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    gap:20px;
+}
+
+.layers{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    margin-top:40px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:var(--accent);
+}
+
+.card h3{
+    color:var(--accent);
+    margin-bottom:10px;
+}
+
+.section{
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:2rem;
+}
+
+.architecture{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:700px;
+    margin:auto;
+}
+
+.layer{
+    background:var(--card);
+    border-left:4px solid var(--accent);
+    padding:15px;
+    border-radius:12px;
+}
+
+.layer strong{
+    color:var(--accent);
+}
+
+.flow{
+    text-align:center;
+    font-size:1.1rem;
+    color:var(--muted);
+}
+
+.footer{
+    text-align:center;
+    padding:40px 20px;
+    border-top:1px solid rgba(255,255,255,.08);
+    color:var(--muted);
+}
+
+.cta{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    text-decoration:none;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    color:white;
+    border-radius:999px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.section-title h2{
+    font-size:1.5rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="container">
+
+<div class="badge">
+NEXUS OMNIMIND X
+</div>
+
+<h1>Governed Agentic Intelligence Ecosystem</h1>
+
+<p>
+Transform PDFs, scripts, telemetry, wearable data, diagnostics,
+and knowledge repositories into auditable intelligence,
+autonomous agents, and deployable products.
+</p>
+
+<div class="cta">
+<a href="#architecture" class="btn">
+Explore Architecture
+</a>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<div class="section-title">
+<h2>Mission</h2>
+</div>
+
+<p style="text-align:center;max-width:900px;margin:auto;color:#a8b2c1;">
+NOMX creates a unified intelligence operating system that ingests,
+organizes, grades, governs, audits, and continuously improves
+all information flowing through the ecosystem.
+</p>
+
+</div>
+</section>
+
+<section id="architecture" class="section">
+<div class="container">
+
+<div class="section-title">
+<h2>5-Layer Architecture</h2>
+</div>
+
+<div class="grid layers">
+
+<div class="card">
+<h3>Layer 1</h3>
+<h4>Foundations</h4>
+<p>Ingests PDFs, images, telemetry, scripts, wearable data, and tool outputs.</p>
+</div>
+
+<div class="card">
+<h3>Layer 2</h3>
+<h4>Context</h4>
+<p>Adds meaning through integrations like IronClad, Shadow Seeker, STAGEX, APIs, and MCPs.</p>
+</div>
+
+<div class="card">
+<h3>Layer 3</h3>
+<h4>Multimodal</h4>
+<p>Processes images, audio, video, and sensor-derived intelligence.</p>
+</div>
+
+<div class="card">
+<h3>Layer 4</h3>
+<h4>Agents</h4>
+<p>Creates specialized autonomous agents for analysis, maintenance, and automation.</p>
+</div>
+
+<div class="card">
+<h3>Layer 5</h3>
+<h4>Products</h4>
+<p>Builds dashboards, tools, applications, and operational systems.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<div class="section-title">
+<h2>Governance Core</h2>
+</div>
+
+<div class="grid layers">
+
+<div class="card">
+<h3>GovernorAgent</h3>
+<p>
+Controls permissions, compliance, workflow approval,
+and system-wide enforcement.
+</p>
+</div>
+
+<div class="card">
+<h3>AuditorAgent</h3>
+<p>
+Monitors actions, identifies anomalies,
+and generates improvement recommendations.
+</p>
+</div>
+
+<div class="card">
+<h3>OptimizerAgent</h3>
+<p>
+Applies refinements, scales bottlenecks,
+and evolves workflows over time.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<div class="section-title">
+<h2>Continuous Intelligence Cycle</h2>
+</div>
+
+<div class="architecture">
+
+<div class="layer">
+<strong>1. Collect</strong><br>
+PDFs • Scripts • Telemetry • Tool Outputs
+</div>
+
+<div class="layer">
+<strong>2. Contextualize</strong><br>
+Enrichment through connectors and knowledge sources
+</div>
+
+<div class="layer">
+<strong>3. Grade</strong><br>
+Coherence • Novelty • Urgency • Feasibility
+</div>
+
+<div class="layer">
+<strong>4. Generate</strong><br>
+Create specialized agents and workflows
+</div>
+
+<div class="layer">
+<strong>5. Deploy</strong><br>
+Build dashboards, apps, and products
+</div>
+
+<div class="layer">
+<strong>6. Audit & Optimize</strong><br>
+Improve continuously through governance
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<div class="section-title">
+<h2>Core Outcome</h2>
+</div>
+
+<div class="flow">
+Raw Information
+<br>↓<br>
+Structured Knowledge
+<br>↓<br>
+Governed Intelligence
+<br>↓<br>
+Specialized Agents
+<br>↓<br>
+Operational Products
+</div>
+
+</div>
+</section>
+
+<footer class="footer">
+<h3>Nexus OmniMind X</h3>
+<p>
+A Governed, Modular, Self-Improving Agentic Intelligence Ecosystem
+</p>
+</footer>
+
+</body>
+</html>
